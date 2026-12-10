@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/trivago/go-bootstrap/compare/v2.0.0...v2.0.1) (2026-12-10)
+
+
+### Miscellaneous
+
+* **deps:** bump the minor-and-patch group across 1 directory with 3 updates ([#27](https://github.com/trivago/go-bootstrap/issues/27)) ([bea5156](https://github.com/trivago/go-bootstrap/commit/bea515625e177e4589bb0ec61f4688598d507bf4))
+
 ## [2.0.0](https://github.com/trivago/go-bootstrap/compare/v1.3.2...v2.0.0) (2026-07-31)
 
 
